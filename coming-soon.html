@@ -1,0 +1,221 @@
+<!doctype html>
+<html class="no-js" lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="description" content="Hereditas is coming soon!" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+    <!-- The above 4 meta tags *must* come first in the head; any other head content must come *after* these tags -->
+
+    <!-- Title  -->
+    <title>Hereditas - Coming Soon</title>
+
+    <!-- Favicon  -->
+    <link rel="icon" href="assets/img/favicon.png" />
+
+    <!-- ***** All CSS Files ***** -->
+
+    <!-- Style css -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+
+  <body>
+    <div class="main">
+      <!-- ***** Preloader Start ***** -->
+      <div class="preloader-main">
+        <div class="preloader-wapper">
+          <svg
+            class="preloader"
+            xmlns="http://www.w3.org/2000/svg"
+            version="1.1"
+            width="600"
+            height="200"
+          >
+            <defs>
+              <filter id="goo" x="-40%" y="-40%" height="200%" width="400%">
+                <feGaussianBlur
+                  in="SourceGraphic"
+                  stdDeviation="10"
+                  result="blur"
+                />
+                <feColorMatrix
+                  in="blur"
+                  mode="matrix"
+                  values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 19 -8"
+                  result="goo"
+                />
+              </filter>
+            </defs>
+            <g filter="url(#goo)">
+              <circle class="dot" cx="50" cy="50" r="25" fill="#203d52" />
+              <circle class="dot" cx="50" cy="50" r="25" fill="#203d52" />
+            </g>
+          </svg>
+          <div>
+            <div class="loader-section section-left"></div>
+            <div class="loader-section section-right"></div>
+          </div>
+        </div>
+      </div>
+      <!-- ***** Preloader End ***** -->
+
+      <!-- ***** Coming Soon Area Start ***** -->
+      <section
+        id="home"
+        class="coming-soon has-overlay overlay-gradient vh-100"
+      >
+        <div class="container h-100">
+          <div class="row justify-content-center align-items-center h-100">
+            <div class="col-12 col-md-7 text-center">
+              <!-- Logo -->
+              <div class="mb-5">
+                <a href="index.html">
+                  <img
+                    src="assets/img/logo/logo.png"
+                    alt="Hereditas Logo"
+                    style="width: 60%"
+                  />
+                </a>
+              </div>
+              <h1 class="text-white">Coming Soon!</h1>
+              <p class="text-white">
+                We're bringing Hereditas to Android! Experience the future of
+                cultural exploration with AI-powered heritage recognition. The
+                revolution is almost here—stay tuned for something
+                extraordinary.
+              </p>
+
+              <!-- Email Signup Form -->
+              <div class="email-signup-form mt-5">
+                <form
+                  id="emailForm"
+                  class="d-flex flex-column align-items-center"
+                >
+                  <div class="d-flex w-100" style="max-width: 600px">
+                    <input
+                      type="email"
+                      id="emailInput"
+                      class="form-control form-control-lg"
+                      placeholder="Enter your email"
+                      required
+                      style="
+                        flex: 1;
+                        padding: 15px 20px;
+                        border-radius: 50px 0 0 50px;
+                        border: 2px solid rgba(255, 255, 255, 0.3);
+                        border-right: none;
+                        background: rgba(255, 255, 255, 0.1);
+                        color: white;
+                        font-size: 16px;
+                      "
+                    />
+                    <button
+                      type="submit"
+                      class="btn btn-lg"
+                      style="
+                        padding: 15px 25px;
+                        border-radius: 0 50px 50px 0;
+                        background: linear-gradient(
+                          135deg,
+                          #203d52 0%,
+                          #1a5f7a 100%
+                        );
+                        color: white;
+                        border: none;
+                        font-weight: 600;
+                        transition: all 0.3s ease;
+                        white-space: nowrap;
+                      "
+                    >
+                      Notify Me
+                    </button>
+                  </div>
+                  <div id="message" class="mt-3"></div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ***** Coming Soon Area End ***** -->
+    </div>
+
+    <!-- ***** All jQuery Plugins ***** -->
+
+    <!-- jQuery(necessary for all JavaScript plugins) -->
+    <script src="assets/js/vendor/jquery.min.js"></script>
+
+    <!-- Bootstrap js -->
+    <script src="assets/js/vendor/popper.min.js"></script>
+    <script src="assets/js/vendor/bootstrap.min.js"></script>
+
+    <!-- Plugins js -->
+    <script src="assets/js/vendor/slider.min.js"></script>
+    <script src="assets/js/vendor/owl.carousel.min.js"></script>
+    <script src="assets/js/vendor/counterup.js"></script>
+    <script src="assets/js/vendor/waypoint.js"></script>
+    <script src="assets/js/vendor/aos.js"></script>
+    <script src="assets/js/vendor/wow.min.js"></script>
+    <script src="assets/js/vendor/gallery.min.js"></script>
+
+    <!-- Main js -->
+    <script src="assets/js/main.js"></script>
+
+    <!-- Supabase JS -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <!-- Email Form Handler -->
+    <script>
+      window.addEventListener("load", function () {
+        const supabaseUrl = "https://ufcyulunatsjcrjbnwmp.supabase.co";
+        const supabaseAnonKey =
+          "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InVmY3l1bHVuYXRzamNyamJud21wIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTg4OTM5MzcsImV4cCI6MjA3NDQ2OTkzN30.6J9xiaNoKY1UBXtVIPZbrE_dpz4JKZdPDatlhyVNJUM";
+
+        const supabase = window.supabase.createClient(
+          supabaseUrl,
+          supabaseAnonKey,
+        );
+
+        document
+          .getElementById("emailForm")
+          .addEventListener("submit", async function (e) {
+            e.preventDefault();
+
+            const emailInput = document.getElementById("emailInput");
+            const messageDiv = document.getElementById("message");
+            const submitButton = e.target.querySelector(
+              'button[type="submit"]',
+            );
+
+            const email = emailInput.value.trim();
+
+            submitButton.disabled = true;
+            submitButton.textContent = "Sending...";
+            messageDiv.textContent = "";
+
+            try {
+              const { data, error } = await supabase
+                .from("play_store")
+                .insert([{ mail: email }]);
+
+            if (error) throw error;
+
+            messageDiv.innerHTML =
+              '<p style="color: white; font-weight: 600; background: #203d52; padding: 12px 24px; border-radius: 50px; border: none;">Thank you! We\'ll notify you when we launch.</p>';
+            emailInput.value = "";
+          } catch (error) {
+            console.error("Error:", error);
+            messageDiv.innerHTML =
+              '<p style="color: white; font-weight: 600; background: #e34f4f; padding: 12px 24px; border-radius: 50px; border: none;">Something went wrong. Please try again.</p>';
+          } finally {
+              submitButton.disabled = false;
+              submitButton.textContent = "Notify Me";
+            }
+          });
+      });
+    </script>
+  </body>
+</html>
